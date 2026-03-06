@@ -58,7 +58,7 @@ export default function ModernFAQ() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 md:gap-16"
+        className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 md:gap-16 items-center"
       >
 
         {/* LEFT FAQ */}
@@ -134,12 +134,16 @@ export default function ModernFAQ() {
           className="flex justify-center md:justify-end"
         >
 
-          <div className="md:sticky md:top-24">
+          <div className="relative w-[260px] sm:w-[340px] md:w-[500px] lg:w-[600px]">
 
+            {/* Glow background */}
+            <div className="absolute inset-0 bg-gradient-to-r from-orange-300 to-red-300 rounded-[60%_40%_30%_70%/60%_30%_70%_40%] blur-3xl opacity-40"></div>
+
+            {/* Blob Shape Image */}
             <motion.img
               src="/got/image1.png"
               alt="Digital marketing illustration"
-              className="w-[260px] sm:w-[340px] md:w-[500px] lg:w-[600px] object-contain"
+              className="relative rounded-[60%_40%_30%_70%/60%_30%_70%_40%] object-cover shadow-2xl"
               animate={{ y: [0, -12, 0] }}
               transition={{ duration: 6, repeat: Infinity }}
             />

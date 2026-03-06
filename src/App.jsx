@@ -15,6 +15,8 @@ import Whatsupp2 from './assets/whatupp2'
 import Header from "./don/header"
 import Icons from "./don/icons"
 import Project from "./don/project"
+import Home5 from "./don/home5"
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -22,7 +24,7 @@ function App() {
   return (
     <>
       <Header/>
-      <Home0/>
+      <Home5/>
       <Home1/>
       <Home2/>
       <Home3/>
@@ -32,6 +34,7 @@ function App() {
       <Text/>
       <Home4/>
       <Otherservice/>
+       <Home0/>
       <Footer/>
       <Whatsupp2/>
     </>

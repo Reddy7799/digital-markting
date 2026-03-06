@@ -78,7 +78,7 @@ export default function Bento() {
   const [active, setActive] = useState(null);
 
   return (
-    <section className="relative py-24 px-6 overflow-hidden min-h-screen bg-gradient-to-r from-gray-100 via-orange-100 to-red-100">
+    <section className="relative py-24 px-6 overflow-hidden min-h-screen bg-gradient-to-r from-gray-100 via-orange-100 to-red-100" id="project">
 
       <div className="max-w-7xl mx-auto">
 

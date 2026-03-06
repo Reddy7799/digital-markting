@@ -105,7 +105,7 @@ const Testimonial = () => {
 
           <div className="relative z-10 flex flex-col justify-end h-full p-8 md:p-12">
 
-            <div className="absolute top-8 right-8 text-white/10">
+            <div className="absolute top-8 right-8 text-orange-500/50">
               <Quote size={100} className="rotate-180" />
             </div>
 

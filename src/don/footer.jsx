@@ -14,7 +14,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="relative bg-gradient-to-r from-gray-200 via-orange-200 to-red-200 text-black pt-20 pb-8 overflow-hidden" id="footer">
+    <footer className="relative bg-gradient-to-r from-gray-200 via-orange-200 to-red-200 text-black pt-10 overflow-hidden" >
 
       {/* Decorative Top Border */}
       <div
@@ -169,7 +169,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-400 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="border-t border-gray-400 pt-3 -mt-5 flex flex-col md:flex-row justify-between items-center gap-4">
 
           <p className="text-gray-700 text-sm">
             © {new Date().getFullYear()} VBLP Digital. All Rights Reserved.

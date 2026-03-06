@@ -85,7 +85,7 @@ const Service = () => {
       type: "text", 
       icon: <Target className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image2.jpeg", 
+      img: "got/image0.png", 
       details: {
         description: "We design high-converting funnels that attract qualified prospects and turn them into paying customers.",
         list: ["Landing page optimization", "Paid campaigns", "CRM integration", "Conversion tracking", "Automated follow-ups"],
@@ -94,13 +94,13 @@ const Service = () => {
         stats: "150% Avg Increase in Leads"
       }
     },
-    { type: "image", img: "got/image2.jpeg" },
+    { type: "image", img: "got/image0.png" },
     { 
       title: "Search Engine Optimization (SEO)", 
       type: "text", 
       icon: <Search className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image9.jpeg", 
+      img: "got/image2.png", 
       details: {
         description: "Rank higher. Get discovered. Stay ahead. Our SEO strategies help your website appear on top search results organically.",
         list: ["On-page & technical SEO", "Keyword research", "Competitor analysis", "Link building", "Local SEO optimization"],
@@ -109,16 +109,16 @@ const Service = () => {
         stats: "Top 3 Ranking Guarantee"
       }
     },
-    { type: "image", img: "got/image9.jpeg" },
+    { type: "image", img: "got/image2.png" },
     
     // ROW 2
-    { type: "image", img: "got/image7.jpeg" },
+    { type: "image", img: "got/image3.png" },
     { 
       title: "Social Media Optimization (SMO)", 
       type: "text", 
       icon: <Share2 className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image7.jpeg", 
+      img: "got/image3.png", 
       details: {
         description: "Build credibility and brand authority across platforms. We optimize your profiles, create engaging content, and grow your audience organically.",
         list: ["Facebook Optimization", "Instagram Growth", "LinkedIn Branding", "Twitter Management", "Profile Optimization"],
@@ -127,13 +127,13 @@ const Service = () => {
         stats: "10k+ Followers Growth"
       }
     },
-    { type: "image", img: "got/image5.jpeg" },
+    { type: "image", img: "got/image5.png" },
     { 
       title: "Social Media Marketing (SMM)", 
       type: "text", 
       icon: <Megaphone className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image5.jpeg", 
+      img: "got/image5.png", 
       details: {
         description: "Turn followers into customers with powerful paid campaigns. We create ads that convert — not just impressions.",
         list: ["Targeted ad campaigns", "Audience research", "Creative ad design", "Retargeting strategies", "ROI-focused performance tracking"],
@@ -149,7 +149,7 @@ const Service = () => {
       type: "text", 
       icon: <MousePointerClick className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image10.jpeg", 
+      img: "got/image4.png", 
       details: {
         description: "Instant visibility. Immediate results. We run high-performing campaigns on Google Search, Display Networks, and YouTube.",
         list: ["Keyword bidding strategies", "Competitor targeting", "Conversion optimization", "Budget management", "YouTube Advertising"],
@@ -158,13 +158,13 @@ const Service = () => {
         stats: "40% Lower CPC"
       }
     },
-    { type: "image", img: "got/image10.jpeg" },
+    { type: "image", img: "got/image4.png" },
     { 
       title: "Email Marketing", 
       type: "text", 
       icon: <Mail className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image4.jpeg", 
+      img: "got/image7.png", 
       details: {
         description: "Nurture leads. Retain customers. Increase repeat sales. Email marketing delivers one of the highest ROIs in digital marketing.",
         list: ["Automated email sequences", "Promotional campaigns", "Newsletter design", "CRM integration", "Performance analytics"],
@@ -173,16 +173,16 @@ const Service = () => {
         stats: "25% Open Rate"
       }
     },
-    { type: "image", img: "/got/image4.jpeg" },
+    { type: "image", img: "/got/image7.png" },
 
     // ROW 4
-    { type: "image", img: "got/image8.jpeg" },
+    { type: "image", img: "got/image6.png" },
     { 
       title: "Video Making & Marketing", 
       type: "text", 
       icon: <Video className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image8.jpeg", 
+      img: "got/image6.png", 
       details: {
         description: "Video is the future of digital engagement. Engage your audience with high-impact visual storytelling.",
         list: ["Promotional videos", "Explainer videos", "Social media reels", "Product videos", "Corporate branding videos"],
@@ -191,13 +191,13 @@ const Service = () => {
         stats: "1M+ Video Views"
       }
     },
-    { type: "image", img: "got/image3.jpeg" },
+    { type: "image", img: "got/image8.png" },
     { 
       title: "Branding & Logo Designing", 
       type: "text", 
       icon: <Palette className="w-8 h-8" />,
       // ✨ ADDED: Image specific to this service
-      img: "got/image3.jpeg", 
+      img: "got/image8.png", 
       details: {
         description: "Your brand is your identity — make it unforgettable. We create brands that stand out and stay memorable.",
         list: ["Logo design", "Brand identity development", "Brand guidelines", "Visual storytelling", "Creative assets"],

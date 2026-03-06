@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { motion } from "framer-motion";
+import { Phone, Mail, MapPin, Star } from "lucide-react";
 
 export default function HeroSection() {
 
@@ -31,7 +32,6 @@ export default function HeroSection() {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormState((prev) => ({ ...prev, [name]: value }));
-
     if (errorMessage) setErrorMessage("");
   };
 
@@ -44,7 +44,6 @@ export default function HeroSection() {
     }
 
     setIsSubmitting(true);
-    setErrorMessage("");
 
     try {
 
@@ -56,10 +55,7 @@ export default function HeroSection() {
         source: "branding"
       };
 
-      const response = await axios.post(
-        "/api/contact",
-        payload
-      );
+      const response = await axios.post("/api/contact", payload);
 
       if (response.status === 200) {
         setIsSuccess(true);
@@ -77,11 +73,9 @@ export default function HeroSection() {
     } catch (error) {
 
       if (error.code === "ERR_NETWORK") {
-        setErrorMessage("Cannot connect to server. Please try again later.");
+        setErrorMessage("Cannot connect to server.");
       } else {
-        setErrorMessage(
-          error.response?.data?.message || "Failed to submit. Please try again."
-        );
+        setErrorMessage("Failed to submit. Please try again.");
       }
 
     } finally {
@@ -90,97 +84,121 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden py-10 md:py-35" id="home">
 
-      {/* Background */}
-      <div className="absolute inset-0 -z-20 bg-gradient-to-r from-gray-200 via-orange-300 to-red-300 opacity-30"></div>
+    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100  text-white py-10 px-6" id="contact">
 
       <motion.div
         variants={container}
         initial="hidden"
         animate="show"
-        className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+        className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center"
       >
 
         {/* LEFT CONTENT */}
+
         <motion.div variants={item}>
 
-          <div className="flex items-center gap-3 mb-4">
+           <div className="flex items-center gap-3 mb-4">
             <span className="w-8 h-[2px] bg-orange-500"></span>
-            <h1 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
-              Digital Marketing
-            </h1>
+            <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+              Get in touch
+            </h2>
           </div>
 
-          <motion.h1
-            variants={item}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight
-            bg-gradient-to-r from-black via-orange-500 to-red-500
-            bg-clip-text text-transparent"
-          >
-            Smart Solutions for a <br /> Digital World
-          </motion.h1>
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent ">
+            Best digital marketing Agency in
+            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent "> Hyderabad</span>
+          </h1>
 
-          <motion.p
-            variants={item}
-            className="mt-6 text-gray-700 text-base md:text-lg"
-          >
-            Digital marketing is the key to growing your business in today’s online world.
-            Our team uses SEO, social media marketing, content marketing,
-            and paid advertising to improve your online presence and drive results.
-          </motion.p>
+          <p className="mt-6 text-gray-500 leading-relaxed">
+            we provide  digital marketing services 
+            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent font-semibold"> VBLP Tech Solutions Pvt. Ltd.</span>
+            in Hyderabad that help businesses grow online, generate quality leads, and increase brand visibility. Our expert team uses proven strategies, advanced tools, and creative campaigns to deliver measurable results for your business.
 
-          {/* Buttons */}
-          <motion.div
-            variants={item}
-            className="flex flex-col sm:flex-row gap-4 sm:gap-6 mt-8"
-          >
+Whether you are a startup, small business, or established brand, our customized digital marketing solutions help you reach the right audience and achieve your marketing goals.
+          </p>
 
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() =>
-                document.getElementById("footer")?.scrollIntoView({ behavior: "smooth" })
-              }
-              className="px-8 py-3 border border-orange-500 text-orange-500 rounded-xl font-semibold hover:bg-orange-500 hover:text-white transition"
-            >
-              Get Started
-            </motion.button>
 
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() =>
-                document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })
-              }
-              className="px-8 py-3 border border-orange-500 text-orange-500 rounded-xl font-semibold hover:bg-orange-500 hover:text-white transition"
-            >
-              Our Service
-            </motion.button>
+          {/* CONTACT BOXES */}
 
-          </motion.div>
+          <div className="mt-10 space-y-6">
+
+            {/* CALL */}
+
+            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+
+              <div className="bg-orange-500 p-4 rounded-xl">
+                <Phone size={22}/>
+              </div>
+
+              <div>
+                <p className="text-gray-500 text-sm">Call Us</p>
+                <p className="font-semibold text-lg text-black">8309390566</p>
+              </div>
+
+            </div>
+
+
+            {/* EMAIL */}
+
+            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+
+              <div className="bg-orange-500 p-4 rounded-xl">
+                <Mail size={22}/>
+              </div>
+
+              <div>
+                <p className="text-gray-500 text-sm">Email Us</p>
+                <p className="font-semibold text-lg  text-black ">
+                  info@vblptechsolutions.com
+                </p>
+              </div>
+
+            </div>
+
+
+            {/* ADDRESS */}
+
+            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+
+              <div className="bg-orange-500 p-4 rounded-xl">
+                <MapPin size={22}/>
+              </div>
+
+              <div>
+                <p className="text-gray-500 text-sm">Visit Us</p>
+                <p className="font-semibold text-lg  text-black ">
+                  KPHB, Hitech City Road, Hyderabad
+                </p>
+              </div>
+
+            </div>
+
+          </div>
 
         </motion.div>
 
+
         {/* RIGHT FORM */}
+
         <motion.div
           variants={item}
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 6, repeat: Infinity }}
-          className="bg-white/80 backdrop-blur-md p-6 sm:p-8 md:p-10 rounded-3xl shadow-xl"
+          className="bg-white/90 text-black backdrop-blur-md p-10 rounded-3xl shadow-xl"
         >
 
-          <p className="text-xs md:text-sm tracking-widest text-gray-500">
+          <p className="text-sm tracking-widest text-gray-500">
             MAKE AN APPOINTMENT
           </p>
 
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-2">
+          <h2 className="text-3xl font-bold mt-2">
             Request a free quote
           </h2>
 
-          <form onSubmit={handleSubmit} className="mt-6 md:mt-8 space-y-5">
+          <form onSubmit={handleSubmit} className="mt-8 space-y-5">
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-4">
 
               <input
                 type="text"
@@ -188,7 +206,7 @@ export default function HeroSection() {
                 value={formState.name}
                 onChange={handleChange}
                 placeholder="Your Name"
-                className="p-3 md:p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
               />
 
               <input
@@ -197,7 +215,7 @@ export default function HeroSection() {
                 value={formState.email}
                 onChange={handleChange}
                 placeholder="Email"
-                className="p-3 md:p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
               />
 
             </div>
@@ -208,7 +226,7 @@ export default function HeroSection() {
               value={formState.contact}
               onChange={handleChange}
               placeholder="Contact Number"
-              className="p-3 md:p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
             />
 
             <textarea
@@ -217,7 +235,7 @@ export default function HeroSection() {
               value={formState.description}
               onChange={handleChange}
               placeholder="Type Your Message"
-              className="p-3 md:p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
             ></textarea>
 
             {errorMessage && (
@@ -230,21 +248,20 @@ export default function HeroSection() {
               </p>
             )}
 
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
+            <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full md:w-auto px-8 py-3 md:px-10 md:py-4 bg-orange-500 text-white rounded-xl font-semibold hover:bg-orange-600 transition"
+              className="w-full px-8 py-4 bg-orange-500 text-white rounded-xl font-semibold hover:bg-orange-600 transition"
             >
               {isSubmitting ? "Sending..." : "Submit Message"}
-            </motion.button>
+            </button>
 
           </form>
 
         </motion.div>
 
       </motion.div>
+
     </section>
   );
 }
