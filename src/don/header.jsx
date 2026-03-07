@@ -56,12 +56,11 @@ function Navbar() {
 
     <nav className="fixed top-0 w-full z-50 shadow-lg">
 
-      <div className="bg-gradient-to-r from-gray-400 via-orange-400 to-red-400 backdrop-blur-xl">
+      <div className="bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-600 backdrop-blur-xl">
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
 
           {/* Logo */}
-
           <div
             onClick={() => scrollToSection("home")}
             className="cursor-pointer flex items-center"
@@ -74,8 +73,7 @@ function Navbar() {
           </div>
 
           {/* Desktop Menu */}
-
-          <div className="hidden md:flex items-center gap-2 px-3 py-2 ">
+          <div className="hidden md:flex items-center gap-2 px-3 py-2">
 
             {links.map((link) => (
 
@@ -86,8 +84,8 @@ function Navbar() {
                   
                   ${
                     active === link.id
-                      ? "bg-white text-red-600 shadow"
-                      : "text-gray-700 hover:bg-white/50 hover:text-red-600"
+                      ? "bg-white text-purple-600 shadow"
+                      : "text-white hover:bg-white/30 hover:text-white"
                   }
                 `}
               >
@@ -99,9 +97,8 @@ function Navbar() {
           </div>
 
           {/* Mobile Toggle */}
-
           <button
-            className="md:hidden p-2 rounded-lg hover:bg-white/30"
+            className="md:hidden p-2 rounded-lg hover:bg-white/30 text-white"
             onClick={() => setOpen(!open)}
           >
             {open ? <X size={26} /> : <Menu size={26} />}
@@ -110,7 +107,6 @@ function Navbar() {
         </div>
 
         {/* Mobile Menu */}
-
         <div
           className={`md:hidden transition-all duration-500 overflow-hidden ${
             open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
@@ -119,7 +115,7 @@ function Navbar() {
 
           <div className="px-6 pb-6 pt-2">
 
-            <div className="flex flex-col gap-2 p-4 rounded-2xl border border-white/30 bg-white/30 backdrop-blur-lg shadow-xl">
+            <div className="flex flex-col gap-2 p-4 rounded-2xl border border-white/30 bg-white/20 backdrop-blur-lg shadow-xl">
 
               {links.map((link) => (
 
@@ -130,8 +126,8 @@ function Navbar() {
                     
                     ${
                       active === link.id
-                        ? "bg-white text-red-600 shadow"
-                        : "text-gray-700 hover:bg-white/50"
+                        ? "bg-white text-purple-600 shadow"
+                        : "text-gray-800 hover:bg-white/50"
                     }
                   `}
                 >

@@ -51,7 +51,7 @@ export default function ModernFAQ() {
   };
 
   return (
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-10 md:py-24">
+    <section className="py-10 md:py-24">
 
       <motion.div
         variants={container}
@@ -66,8 +66,8 @@ export default function ModernFAQ() {
 
           {/* Title */}
           <div className="flex items-center gap-3 mb-8 md:mb-12">
-            <span className="w-8 h-[2px] bg-orange-500"></span>
-            <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+            <span className="w-8 h-[2px] bg-blue-600"></span>
+            <h2 className="text-sm md:text-lg font-semibold text-blue-600 tracking-wide">
               Digital Marketing FAQs
             </h2>
           </div>
@@ -80,7 +80,7 @@ export default function ModernFAQ() {
                 key={index}
                 variants={item}
                 whileHover={{ scale: 1.01 }}
-                className="relative rounded-xl p-[1px] bg-gradient-to-r from-gray-200 via-orange-300 to-red-300"
+                className="relative rounded-xl p-[1px] bg-gradient-to-r from-blue-400 via-blue-600 to-indigo-600"
               >
 
                 <div
@@ -99,9 +99,9 @@ export default function ModernFAQ() {
                       transition={{ duration: 0.3 }}
                     >
                       {active === index ? (
-                        <Minus className="text-orange-500" size={20} />
+                        <Minus className="text-blue-600" size={20} />
                       ) : (
-                        <Plus className="text-orange-500" size={20} />
+                        <Plus className="text-blue-600" size={20} />
                       )}
                     </motion.div>
                   </div>
@@ -137,7 +137,7 @@ export default function ModernFAQ() {
           <div className="relative w-[260px] sm:w-[340px] md:w-[500px] lg:w-[600px]">
 
             {/* Glow background */}
-            <div className="absolute inset-0 bg-gradient-to-r from-orange-300 to-red-300 rounded-[60%_40%_30%_70%/60%_30%_70%_40%] blur-3xl opacity-40"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-blue-400 via-blue-600 to-indigo-600 rounded-[60%_40%_30%_70%/60%_30%_70%_40%] blur-3xl opacity-40"></div>
 
             {/* Blob Shape Image */}
             <motion.img

@@ -85,7 +85,7 @@ export default function HeroSection() {
 
   return (
 
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-10 px-6" id="contact">
+    <section className="bg-white py-10 px-6" id="contact">
 
       <motion.div
         variants={container}
@@ -99,20 +99,20 @@ export default function HeroSection() {
         <motion.div variants={item}>
 
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[2px] bg-orange-500"></span>
-            <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+            <span className="w-8 h-[2px] bg-blue-600"></span>
+            <h2 className="text-sm md:text-lg font-semibold text-blue-600 tracking-wide">
               Get in touch
             </h2>
           </div>
 
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-black via-blue-600 to-indigo-600 bg-clip-text text-transparent">
             Best digital marketing Agency in
-            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent"> Hyderabad</span>
+            <span className="bg-gradient-to-r from-black via-blue-600 to-indigo-600 bg-clip-text text-transparent"> Hyderabad</span>
           </h1>
 
           <p className="mt-6 text-gray-600 leading-relaxed text-[20px]">
             We provide digital marketing services at
-            <span className="font-semibold text-orange-600"> VBLP Tech Solutions Pvt. Ltd.</span>
+            <span className="font-semibold text-blue-600"> VBLP Tech Solutions Pvt. Ltd.</span>
             in Hyderabad that help businesses grow online, generate quality leads, and increase brand visibility. Our expert team uses proven strategies, advanced tools, and creative campaigns to deliver measurable results for your business.
 
             Whether you are a startup, small business.
@@ -126,7 +126,7 @@ export default function HeroSection() {
 
             <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-3 rounded-lg text-white">
+              <div className="bg-blue-600 p-3 rounded-lg text-white">
                 <Phone size={20}/>
               </div>
 
@@ -142,7 +142,7 @@ export default function HeroSection() {
 
             <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-3 rounded-lg text-white">
+              <div className="bg-blue-600 p-3 rounded-lg text-white">
                 <Mail size={20}/>
               </div>
 
@@ -160,7 +160,7 @@ export default function HeroSection() {
 
             <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-3 rounded-lg text-white">
+              <div className="bg-blue-600 p-3 rounded-lg text-white">
                 <MapPin size={20}/>
               </div>
 
@@ -205,7 +205,7 @@ export default function HeroSection() {
                 value={formState.name}
                 onChange={handleChange}
                 placeholder="Your Name"
-                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-blue-600"
               />
 
               <input
@@ -214,7 +214,7 @@ export default function HeroSection() {
                 value={formState.email}
                 onChange={handleChange}
                 placeholder="Email"
-                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+                className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-blue-600"
               />
 
             </div>
@@ -225,7 +225,7 @@ export default function HeroSection() {
               value={formState.contact}
               onChange={handleChange}
               placeholder="Contact Number"
-              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-blue-600"
             />
 
             <textarea
@@ -234,7 +234,7 @@ export default function HeroSection() {
               value={formState.description}
               onChange={handleChange}
               placeholder="Type Your Message"
-              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-orange-400"
+              className="p-4 rounded-xl bg-gray-100 w-full outline-none focus:ring-2 focus:ring-blue-600"
             ></textarea>
 
             {errorMessage && (
@@ -252,7 +252,7 @@ export default function HeroSection() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full px-8 py-4 bg-orange-500 text-white rounded-xl font-semibold border-2 border-orange-500 hover:bg-white hover:text-orange-500 transition"
+              className="w-full px-8 py-4 bg-blue-600 text-white rounded-xl font-semibold border-2 border-blue-600 hover:bg-white hover:text-blue-600 transition"
             >
               {isSubmitting ? "Sending..." : "Submit Message"}
             </button>

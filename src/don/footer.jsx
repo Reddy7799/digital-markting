@@ -1,5 +1,5 @@
 import React from "react";
-import { Facebook, Instagram, Twitter, Mail, Phone, MapPin, Youtube } from "lucide-react";
+import { Facebook, Instagram, Twitter, Mail, Phone, MapPin, Youtube, Linkedin } from "lucide-react";
 
 const Footer = () => {
   const scrollToSection = (id) => {
@@ -10,11 +10,11 @@ const Footer = () => {
   };
 
   const gradientStyle = {
-    backgroundImage: "linear-gradient(to right, #f97316, #ef4444)",
+    backgroundImage: "linear-gradient(to right, #2563eb, #1d4ed8)",
   };
 
   return (
-    <footer className="relative bg-gradient-to-r from-gray-200 via-orange-200 to-red-200 text-black pt-10 overflow-hidden">
+    <footer className="relative  text-black pt-10 overflow-hidden">
 
       {/* Decorative Top Border */}
       <div
@@ -23,8 +23,8 @@ const Footer = () => {
       />
 
       {/* Background Decorative Blurs */}
-      <div className="absolute top-0 left-0 w-72 sm:w-96 h-72 sm:h-96 bg-orange-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-red-500/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2 pointer-events-none" />
+      <div className="absolute top-0 left-0 w-72 sm:w-96 h-72 sm:h-96 bg-blue-600/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-indigo-600/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -51,7 +51,7 @@ const Footer = () => {
               {[
                 { icon: <Facebook size={18} />, link: "https://www.facebook.com/vblpdigitalservices" },
                 { icon: <Instagram size={18} />, link: "https://www.instagram.com/vblptechsolutions/" },
-                { icon: <Twitter size={18} />, link: "https://www.instagram.com/vblptechsolutions/" },
+                { icon: <Linkedin size={18} />, link: "https://www.linkedin.com/company/vblp-tech-solutions-pvt-lt/?viewAsMember=true" },
                 { icon: <Youtube size={18} />, link: "https://www.youtube.com/@vblptechsolutions2399" }
               ].map((social, index) => (
                 <a
@@ -59,7 +59,7 @@ const Footer = () => {
                   href={social.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-full border border-gray-400 flex items-center justify-center text-gray-700 hover:border-orange-500 hover:text-orange-600 hover:bg-orange-100 transition-all duration-300"
+                  className="w-9 h-9 rounded-full border border-gray-400 flex items-center justify-center text-gray-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-100 transition-all duration-300"
                 >
                   {social.icon}
                 </a>
@@ -72,7 +72,7 @@ const Footer = () => {
           <div className="lg:pl-8">
             <h3 className="text-lg font-semibold mb-6 text-black relative inline-block">
               Quick Links
-              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-orange-500 rounded-full" />
+              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-blue-600 rounded-full" />
             </h3>
 
             <ul className="space-y-3">
@@ -87,9 +87,9 @@ const Footer = () => {
                 <li key={index}>
                   <button
                     onClick={() => scrollToSection(link.id)}
-                    className="text-gray-700 hover:text-orange-600 transition-colors duration-300 text-sm flex items-center group"
+                    className="text-gray-700 hover:text-blue-600 transition-colors duration-300 text-sm flex items-center group"
                   >
-                    <span className="w-0 group-hover:w-2 h-px bg-orange-500 mr-0 group-hover:mr-2 transition-all duration-300" />
+                    <span className="w-0 group-hover:w-2 h-px bg-blue-600 mr-0 group-hover:mr-2 transition-all duration-300" />
                     {link.label}
                   </button>
                 </li>
@@ -101,7 +101,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-6 text-black relative inline-block">
               Our Services
-              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-orange-500 rounded-full" />
+              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-blue-600 rounded-full" />
             </h3>
 
             <ul className="space-y-3">
@@ -116,9 +116,9 @@ const Footer = () => {
                 <li key={index}>
                   <button
                     onClick={() => scrollToSection("services")}
-                    className="text-gray-700 hover:text-orange-600 transition-colors duration-300 text-sm flex items-center group"
+                    className="text-gray-700 hover:text-blue-600 transition-colors duration-300 text-sm flex items-center group"
                   >
-                    <span className="w-0 group-hover:w-2 h-px bg-orange-500 mr-0 group-hover:mr-2 transition-all duration-300" />
+                    <span className="w-0 group-hover:w-2 h-px bg-blue-600 mr-0 group-hover:mr-2 transition-all duration-300" />
                     {item}
                   </button>
                 </li>
@@ -130,13 +130,13 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-6 text-black relative inline-block">
               Contact Info
-              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-orange-500 rounded-full" />
+              <span className="absolute left-0 -bottom-2 w-8 h-0.5 bg-blue-600 rounded-full" />
             </h3>
 
             <div className="space-y-5">
 
               <div className="flex items-start gap-4 group">
-                <div className="mt-1 w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
+                <div className="mt-1 w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-blue-600 group-hover:bg-blue-100 transition-colors shrink-0">
                   <MapPin size={16} />
                 </div>
 
@@ -148,26 +148,26 @@ const Footer = () => {
               </div>
 
               <div className="flex items-center gap-4 group">
-                <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
+                <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-blue-600 group-hover:bg-blue-100 transition-colors shrink-0">
                   <Phone size={16} />
                 </div>
 
                 <a
                   href="tel:+918309390566"
-                  className="text-gray-700 text-sm hover:text-orange-600 transition-colors"
+                  className="text-gray-700 text-sm hover:text-blue-600 transition-colors"
                 >
                   +91-8309390566
                 </a>
               </div>
 
               <div className="flex items-center gap-4 group">
-                <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
+                <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-blue-600 group-hover:bg-blue-100 transition-colors shrink-0">
                   <Mail size={16} />
                 </div>
 
                 <a
                   href="mailto:info@vblptechsolutions.com"
-                  className="text-gray-700 text-sm hover:text-orange-600 transition-colors break-all"
+                  className="text-gray-700 text-sm hover:text-blue-600 transition-colors break-all"
                 >
                   info@vblptechsolutions.com
                 </a>
@@ -179,7 +179,6 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-
         <div className="border-t border-gray-400 pt-4 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
 
           <p className="text-gray-700 text-sm">
@@ -187,8 +186,8 @@ const Footer = () => {
           </p>
 
           <div className="flex gap-6 text-sm">
-            <span className="text-gray-700 text-sm ">
-              Powered by VBLP Tech Solutions
+            <span className="text-gray-700 text-sm">
+              Powered by VBLP Tech Solutions.pvt.ltd
             </span>
           </div>
 

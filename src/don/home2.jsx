@@ -19,7 +19,7 @@ export default function StatsSection() {
   };
 
   return (
-    <section className="py-10 sm:py-12 md:py-14 px-4 bg-gradient-to-r from-gray-100 via-orange-100 to-red-100">
+    <section className="py-10 sm:py-12 md:py-14 px-4 ">
 
       <motion.div
         variants={container}
@@ -37,10 +37,10 @@ export default function StatsSection() {
           whileHover={{ y: -4, scale: 1.02 }}
           className="text-center"
         >
-          <BarChart3 className="mx-auto text-orange-500 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
+          <BarChart3 className="mx-auto  text-blue-600 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
-            <CountUp end={800} duration={3} />+
+            <CountUp end={250} duration={3} />+
           </h2>
 
           <p className="text-gray-500 mt-2 text-[10px] sm:text-xs md:text-sm tracking-wide">
@@ -54,7 +54,7 @@ export default function StatsSection() {
           whileHover={{ y: -4, scale: 1.02 }}
           className="text-center"
         >
-          <Megaphone className="mx-auto text-orange-500 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
+          <Megaphone className="mx-auto  text-blue-600 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
             <CountUp end={500} duration={3} />+
@@ -71,10 +71,10 @@ export default function StatsSection() {
           whileHover={{ y: -4, scale: 1.02 }}
           className="text-center"
         >
-          <Presentation className="mx-auto text-orange-500 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
+          <Presentation className="mx-auto  text-blue-600 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
-            <CountUp end={300} duration={3} />+
+            <CountUp end={50} duration={3} />+
           </h2>
 
           <p className="text-gray-500 mt-2 text-[10px] sm:text-xs md:text-sm tracking-wide">
@@ -88,10 +88,10 @@ export default function StatsSection() {
           whileHover={{ y: -4, scale: 1.02 }}
           className="text-center"
         >
-          <Users className="mx-auto text-orange-500 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
+          <Users className="mx-auto  text-blue-600 w-6 h-6 sm:w-7 sm:h-7 mb-3" />
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
-            <CountUp end={2879} duration={3} separator="," />+
+            <CountUp end={110} duration={3} separator="," />+
           </h2>
 
           <p className="text-gray-500 mt-2 text-[10px] sm:text-xs md:text-sm tracking-wide">

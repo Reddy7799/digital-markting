@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-10 overflow-hidden">
+    <section className=" py-10 overflow-hidden">
 
       <motion.div
         ref={ref}
@@ -49,22 +49,21 @@ export default function WhyChooseUs() {
 
           {/* Section Title */}
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[2px] bg-orange-500"></span>
-            <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+            <span className="w-8 h-[2px] bg-blue-600"></span>
+            <h2 className="text-sm md:text-lg font-semibold  text-blue-600 tracking-wide">
               Why Choose Us
             </h2>
           </div>
 
           {/* Main Heading */}
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold
-          bg-gradient-to-r from-black via-orange-500 to-red-500 
-          bg-clip-text text-transparent leading-tight">
+          bg-gradient-to-r from-gray-900 via-blue-600 to-purple-600 bg-clip-text text-transparent leading-tight">
             We know how to manage business
           </h2>
 
           {/* Description */}
           <p className="text-gray-600 mt-6 leading-relaxed text-[20px]">
-            <span className="font-semibold text-orange-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
+            <span className="font-semibold  text-blue-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
              Digital Marketing, we focus on helping businesses grow in the
             digital world through smart strategies, creative campaigns, and
             data-driven marketing.
@@ -144,7 +143,7 @@ export default function WhyChooseUs() {
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 5, repeat: Infinity }}
             className="absolute top-4 md:top-10 left-4 md:left-10
-            bg-gray-900 text-orange-500 p-4 md:p-6 rounded-2xl shadow-xl z-10 text-center"
+            bg-gray-900  text-blue-600 p-4 md:p-6 rounded-2xl shadow-xl z-10 text-center"
           >
             <h3 className="text-2xl md:text-3xl font-bold">
               {inView && <CountUp end={9} duration={3} />}+

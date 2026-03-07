@@ -69,15 +69,15 @@ const Testimonial = () => {
   const activeSlide = slides[currentIndex];
 
   return (
-    <div className="relative w-full min-h-screen flex flex-col items-center justify-center bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 overflow-hidden p-4 md:p-8">
+    <div className="relative w-full min-h-screen flex flex-col items-center justify-center  p-4 md:p-8">
 
       <div
         className="absolute inset-0 opacity-30 blur-3xl transition-all duration-1000"
-        style={{ backgroundImage: `radial-gradient(circle at center, #f97316, transparent 70%)` }}
+        style={{ backgroundImage: `radial-gradient(circle at center, #2563eb, transparent 70%)` }}
       />
 
       <div className="text-center mb-10 z-10">
-        <h1 className="text-3xl md:text-6xl font-bold bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
+        <h1 className="text-3xl md:text-6xl font-bold bg-gradient-to-r from-gray-900 via-blue-600 to-indigo-600 bg-clip-text text-transparent">
           Client Success Stories
         </h1>
         <p className="text-slate-600 mt-2 font-medium text-[20px]">
@@ -100,16 +100,16 @@ const Testimonial = () => {
             className="absolute inset-0 w-full h-full object-cover transition-transform duration-[7000ms] ease-linear group-hover:scale-110 animate-slow-zoom"
           />
 
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-orange-400/70 to-red-500/50 opacity-90 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-blue-600/70 to-indigo-600/50 opacity-90 mix-blend-multiply" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
 
           <div className="relative z-10 flex flex-col justify-end h-full p-8 md:p-12">
 
-            <div className="absolute top-8 right-8 text-orange-500/50">
+            <div className="absolute top-8 right-8 text-blue-600/50">
               <Quote size={100} className="rotate-180" />
             </div>
 
-            <blockquote className="text-xl md:text-2xl font-light text-white leading-relaxed mb-6 italic border-l-4 border-orange-500 pl-4">
+            <blockquote className="text-xl md:text-2xl font-light text-white leading-relaxed mb-6 italic border-l-4 border-blue-600 pl-4">
               "{activeSlide.description}"
             </blockquote>
 
@@ -119,14 +119,14 @@ const Testimonial = () => {
                 <h3 className="text-2xl font-bold text-white tracking-wide">
                   {activeSlide.name}
                 </h3>
-                <p className="text-orange-300 text-sm font-semibold uppercase tracking-widest mt-1">
+                <p className="text-blue-300 text-sm font-semibold uppercase tracking-widest mt-1">
                   {activeSlide.role}
                 </p>
               </div>
 
               <div className="flex gap-1">
                 {[1,2,3,4,5].map((star) => (
-                  <Star key={star} className="w-5 h-5 text-orange-400 fill-orange-400" />
+                  <Star key={star} className="w-5 h-5 text-blue-400 fill-blue-400" />
                 ))}
               </div>
 
@@ -136,14 +136,14 @@ const Testimonial = () => {
 
         <button
           onClick={prevSlide}
-          className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 md:-translate-x-16 w-12 h-12 rounded-full bg-white/20 backdrop-blur-md border border-orange-200 flex items-center justify-center text-orange-800 hover:bg-orange-500 hover:text-white transition-all duration-300 hover:scale-110 shadow-xl"
+          className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 md:-translate-x-16 w-12 h-12 rounded-full bg-white/20 backdrop-blur-md border border-blue-200 flex items-center justify-center text-blue-800 hover:bg-blue-600 hover:text-white transition-all duration-300 hover:scale-110 shadow-xl"
         >
           <ChevronLeft className="w-6 h-6" />
         </button>
 
         <button
           onClick={nextSlide}
-          className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 md:translate-x-16 w-12 h-12 rounded-full bg-white/20 backdrop-blur-md border border-orange-200 flex items-center justify-center text-orange-800 hover:bg-orange-500 hover:text-white transition-all duration-300 hover:scale-110 shadow-xl"
+          className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 md:translate-x-16 w-12 h-12 rounded-full bg-white/20 backdrop-blur-md border border-blue-200 flex items-center justify-center text-blue-800 hover:bg-blue-600 hover:text-white transition-all duration-300 hover:scale-110 shadow-xl"
         >
           <ChevronRight className="w-6 h-6" />
         </button>
@@ -157,7 +157,7 @@ const Testimonial = () => {
             onClick={() => setCurrentIndex(index)}
             className={`transition-all duration-500 rounded-full ${
               index === currentIndex
-                ? "w-8 h-2 bg-orange-500"
+                ? "w-8 h-2 bg-blue-600"
                 : "w-2 h-2 bg-black/20"
             }`}
           />

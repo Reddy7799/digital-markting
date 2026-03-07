@@ -49,7 +49,7 @@ export default function Otherservice() {
   }
 
   return (
-    <section className="relative py-10 overflow-hidden bg-gradient-to-r from-gray-100 via-orange-100 to-red-100" id="Otherservice">
+    <section className="relative py-10 overflow-hidden " id="Otherservice">
 
       {/* Animated background */}
       <motion.div
@@ -62,7 +62,7 @@ export default function Otherservice() {
 
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-6xl font-bold mb-4 bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
+          <h2 className="text-6xl font-bold mb-4 bg-gradient-to-r from-gray-900 via-blue-600 to-indigo-600 bg-clip-text text-transparent">
             Explore Our Other Services
           </h2>
 
@@ -72,7 +72,7 @@ export default function Otherservice() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 bg-gradient-to-r from-gray-100 via-orange-100 to-red-100">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 ">
 
           {services.map((service) => {
 
@@ -85,7 +85,7 @@ export default function Otherservice() {
             return (
               <motion.div
                 key={service.title}
-                className="bg-white/60 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-xl cursor-pointer bg-gradient-to-r from-gray-100 via-orange-100 to-red-100"
+                className="bg-white/60 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-xl cursor-pointer bg-gradient-to-r from-gray-100 via-blue-600/10 to-blue-200"
                 style={{ rotateX, rotateY }}
                 whileHover={{ scale: 1.05 }}
                 animate={{ y: [0, -6, 0] }}
@@ -104,7 +104,7 @@ export default function Otherservice() {
               >
 
                 {/* Icon */}
-                <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-orange-500 mb-5 text-black">
+                <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-600 mb-5 text-white">
                   {service.icon}
                 </div>
 
@@ -117,7 +117,7 @@ export default function Otherservice() {
                 </p>
 
                 <motion.button
-                  className="flex items-center gap-2 text-sm font-medium text-black hover:text-orange-500"
+                  className="flex items-center gap-2 text-sm font-medium text-black hover:text-blue-600"
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   onClick={() => openLink(service.link)}

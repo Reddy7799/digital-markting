@@ -3,7 +3,7 @@ import { PhoneCall } from "lucide-react";
 
 export default function AboutSection() {
   return (
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 overflow-hidden   px-6" id="about">
+    <section className="bg-white overflow-hidden   px-6" id="about">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16 items-center mb-10">
 
         {/* LEFT IMAGES */}
@@ -33,24 +33,24 @@ export default function AboutSection() {
         <div>
 
           <div className="flex items-center gap-3">
-            <span className="w-8 h-[2px] bg-orange-500"></span>
-            <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+            <span className="w-8 h-[2px] bg-blue-600"></span>
+            <h2 className="text-sm md:text-lg font-semibold  text-blue-600 tracking-wide">
               About Business
             </h2>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mt-6 bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mt-6 bg-gradient-to-r from-gray-900 via-blue-600 to-purple-600 bg-clip-text leading-tight text-transparent">
             Smart and effective <br /> business .
           </h1>
 
           <p className="mt-6 md:mt-7 text-gray-600 leading-relaxed text-[20px]">
-          <span className="font-semibold text-orange-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
+          <span className="font-semibold  text-blue-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
            is a results-driven digital marketing and technology company dedicated to helping businesses grow in the digital world. We specialize in services such as Search Engine Optimization (SEO), Social Media Marketing, Website Development, Google Ads, and Online Branding.
           </p>
 
           <div className="flex items-center gap-6 mt-8">
 
-            <div className="w-12 h-12 md:w-14 md:h-14 bg-orange-500 rounded-full flex items-center justify-center text-black shadow-lg">
+            <div className="w-12 h-12 md:w-14 md:h-14  text-blue-600 rounded-full flex items-center justify-center text-black shadow-lg">
               <PhoneCall />
             </div>
 

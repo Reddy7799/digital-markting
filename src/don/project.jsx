@@ -19,9 +19,8 @@ const projects = [
     description:
       "NSR County is a premium real estate development project focused on providing modern residential plots with excellent infrastructure and connectivity. Our digital marketing strategy helped promote the project through targeted campaigns, SEO optimization, and social media marketing. By creating engaging content and running high-conversion ad campaigns, we increased online visibility, generated quality leads, and strengthened the brand presence of NSR County in the competitive real estate market.",
     size: "md:col-span-2 md:row-span-2",
-    icon: <Search size={22} className="text-orange-500" />,
-    imageUrl:
-      "got/image11.png",
+    icon: <Search size={22} className="text-blue-600" />,
+    imageUrl: "got/image11.png",
     projectUrl: "https://nsrcounty3.com/"
   },
   {
@@ -29,11 +28,10 @@ const projects = [
     title: "Elmot ",
     category: "SMM",
     description:
-      "Elmot partnered with VBLP Digital Marketing to strengthen its online presence and reach a wider audience. Our team implemented a comprehensive digital marketing strategy including SEO optimization, social media campaigns, and targeted online advertising. Through data-driven insights and engaging content, we improved brand visibility, increased website traffic, and generated quality leads that supported Elmot’s business growth.",
+      "Elmot partnered with VBLP Digital Marketing to strengthen its online presence and reach a wider audience.",
     size: "md:col-span-2",
-    icon: <TrendingUp size={22} className="text-orange-500" />,
-    imageUrl:
-      "got/image12.png",
+    icon: <TrendingUp size={22} className="text-blue-600" />,
+    imageUrl: "got/image12.png",
     projectUrl: "https://www.elmotalternators.com/"
   },
   {
@@ -41,11 +39,10 @@ const projects = [
     title: "VK Innovations",
     category: "PPC",
     description:
-      "VK Innovations collaborated with VBLP Digital Marketing to strengthen its digital presence and promote its innovative technology solutions. Our team developed a comprehensive digital marketing strategy that included search engine optimization (SEO), social media marketing, and targeted online campaigns. By leveraging data-driven insights and creative marketing techniques, we helped VK Innovations improve brand visibility, attract potential clients, and establish a stronger presence in the competitive technology market.",
+      "VK Innovations collaborated with VBLP Digital Marketing to strengthen its digital presence and promote its innovative technology solutions.",
     size: "",
-    icon: <BarChart size={22} className="text-orange-500" />,
-    imageUrl:
-      "got/image13.png",
+    icon: <BarChart size={22} className="text-blue-600" />,
+    imageUrl: "got/image13.png",
     projectUrl: "https://vkinnovations.in/"
   },
   {
@@ -53,11 +50,10 @@ const projects = [
     title: "Shree Annapurna",
     category: "Lead Gen",
     description:
-      "Shree Annapurna partnered with VBLP Digital Marketing to enhance their online presence and reach a larger audience. Our team developed a strategic digital marketing plan including SEO optimization, social media marketing, and targeted advertising campaigns. Through data-driven strategies and engaging content, we improved brand visibility, increased customer engagement, and generated quality leads for the business  We implemented SEO, social media marketing, and paid advertising strategies to strengthen Shree Annapurna’s online presence and increase customer engagement and lead generation.",
+      "Shree Annapurna partnered with VBLP Digital Marketing to enhance their online presence and reach a larger audience.",
     size: "md:row-span-2",
-    icon: <ShieldCheck size={22} className="text-orange-500" />,
-    imageUrl:
-      "got/image51.png",
+    icon: <ShieldCheck size={22} className="text-blue-600" />,
+    imageUrl: "got/image51.png",
     projectUrl: "https://shreeannapurnabrahmanasevasamstha.com/"
   },
   {
@@ -65,11 +61,10 @@ const projects = [
     title: "Kissanemart",
     category: "Branding",
     description:
-      "Kissanemart is an innovative agricultural e-commerce platform designed to empower farmers by connecting them directly with buyers and agricultural resources. Our digital marketing strategy focused on improving online visibility, driving organic traffic, and promoting the platform through SEO, social media marketing, and targeted advertising. By creating engaging campaigns and optimizing search performance, we helped Kissanemart reach a wider farming community and increase user engagement on the platform.",
+      "Kissanemart is an innovative agricultural e-commerce platform designed to empower farmers by connecting them directly with buyers.",
     size: "md:col-span-2",
-    icon: <Zap size={22} className="text-orange-500" />,
-    imageUrl:
-      "got/image14.png",
+    icon: <Zap size={22} className="text-blue-600" />,
+    imageUrl: "got/image14.png",
     projectUrl: "https://www.kissanemart.com"
   }
 ];
@@ -78,7 +73,7 @@ export default function Bento() {
   const [active, setActive] = useState(null);
 
   return (
-    <section className="relative py-24 px-6 overflow-hidden min-h-screen bg-gradient-to-r from-gray-100 via-orange-100 to-red-100" id="project">
+    <section className="relative py-24 px-6 overflow-hidden min-h-screen " id="project">
 
       <div className="max-w-7xl mx-auto">
 
@@ -88,7 +83,7 @@ export default function Bento() {
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-16"
         >
-          <h2 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
+          <h2 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-gray-900 via-blue-600 to-purple-600 bg-clip-text text-transparent">
             Projects
           </h2>
 
@@ -121,14 +116,12 @@ export default function Bento() {
                 className="group relative h-full rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-xl cursor-pointer"
               >
 
-                {/* Image */}
                 <img
                   src={project.imageUrl}
                   alt={project.title}
                   className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700"
                 />
 
-                {/* Content */}
                 <div className="relative z-20 p-6 flex flex-col justify-between h-full bg-gradient-to-t from-black/80 via-black/20 to-transparent">
 
                   <div className="flex justify-between">
@@ -143,17 +136,13 @@ export default function Bento() {
                   </div>
 
                   <div>
-                    <span className="text-[10px] font-black tracking-[0.2em] text-orange-400 uppercase">
+                    <span className="text-[10px] font-black tracking-[0.2em] text-blue-400 uppercase">
                       {project.category}
                     </span>
 
                     <h3 className="text-xl font-bold text-white mt-2">
                       {project.title}
                     </h3>
-
-                    <p className="text-sm text-white/80 mt-2 opacity-0 group-hover:opacity-100 transition line-clamp-2">
-                      {project.description}
-                    </p>
                   </div>
 
                 </div>
@@ -185,7 +174,6 @@ export default function Bento() {
               className="bg-white rounded-3xl overflow-hidden w-full md:w-auto max-w-5xl flex flex-col md:flex-row shadow-2xl relative"
             >
 
-              {/* Close */}
               <button
                 onClick={() => setActive(null)}
                 className="absolute top-4 right-4 z-20 p-2 rounded-full bg-gray-200 hover:bg-gray-300"
@@ -193,7 +181,6 @@ export default function Bento() {
                 <X size={20} />
               </button>
 
-              {/* Image */}
               <div className="w-full md:w-1/2 h-60 sm:h-72 md:h-auto">
                 <img
                   src={active.imageUrl}
@@ -202,7 +189,6 @@ export default function Bento() {
                 />
               </div>
 
-              {/* Content */}
               <div className="w-full md:w-1/2 p-8 flex flex-col justify-between">
 
                 <div>
@@ -213,7 +199,7 @@ export default function Bento() {
                     </div>
 
                     <div>
-                      <span className="text-xs font-bold text-orange-500 uppercase tracking-wider">
+                      <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">
                         {active.category}
                       </span>
 
@@ -233,7 +219,7 @@ export default function Bento() {
                   href={active.projectUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 flex items-center justify-center gap-2 bg-orange-500 text-white px-6 py-3.5 font-semibold rounded-xl hover:bg-orange-600 transition"
+                  className="mt-6 flex items-center justify-center gap-2 bg-blue-600 text-white px-6 py-3.5 font-semibold rounded-xl hover:bg-blue-700 transition"
                 >
                   View Project
                   <ExternalLink size={16} />
