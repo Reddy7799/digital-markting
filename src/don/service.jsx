@@ -204,13 +204,22 @@ const Service = () => {
 
               {/* BUTTON */}
               <div className="border-t p-6">
-                <button
-                  className={`${theme.gradient} w-full text-white py-3 rounded-lg flex items-center justify-center gap-2`}
-                >
-                  Get in touch
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              </div>
+  <button
+    onClick={() => {
+      setSelectedService(null); // close modal
+
+      setTimeout(() => {
+        document.getElementById("contact")?.scrollIntoView({
+          behavior: "smooth",
+        });
+      }, 200); // wait for modal to close
+    }}
+    className={`${theme.gradient} w-full text-white py-3 rounded-lg flex items-center justify-center gap-2`}
+  >
+    Get in touch
+    <ArrowRight className="w-4 h-4" />
+  </button>
+</div>
 
             </div>
           </div>
