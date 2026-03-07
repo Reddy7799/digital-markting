@@ -14,7 +14,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="relative bg-gradient-to-r from-gray-200 via-orange-200 to-red-200 text-black pt-10 overflow-hidden" >
+    <footer className="relative bg-gradient-to-r from-gray-200 via-orange-200 to-red-200 text-black pt-10 overflow-hidden">
 
       {/* Decorative Top Border */}
       <div
@@ -23,25 +23,31 @@ const Footer = () => {
       />
 
       {/* Background Decorative Blurs */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-red-500/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2 pointer-events-none" />
+      <div className="absolute top-0 left-0 w-72 sm:w-96 h-72 sm:h-96 bg-orange-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-red-500/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2 pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12 mb-12">
 
           {/* COLUMN 1 */}
           <div className="flex flex-col gap-6">
+
             <div className="flex items-center">
-              <img src="got/logo.png" alt="logo" className="h-20 w-60 object-contain" />
+              <img
+                src="got/logo.png"
+                alt="logo"
+                className="h-16 sm:h-20 w-40 sm:w-60 object-contain"
+              />
             </div>
 
-            <p className="text-gray-700 text-sm leading-relaxed">
+            <p className="text-gray-700 text-sm leading-relaxed text-[15px]">
               We help businesses grow online through powerful digital marketing,
               branding, and performance-driven strategies that generate real results.
             </p>
 
             {/* Social Icons */}
-            <div className="flex gap-4 mt-2">
+            <div className="flex flex-wrap gap-3 sm:gap-4 mt-2">
               {[
                 { icon: <Facebook size={18} />, link: "https://www.facebook.com/vblpdigitalservices" },
                 { icon: <Instagram size={18} />, link: "https://www.instagram.com/vblptechsolutions/" },
@@ -59,6 +65,7 @@ const Footer = () => {
                 </a>
               ))}
             </div>
+
           </div>
 
           {/* COLUMN 2 */}
@@ -132,6 +139,7 @@ const Footer = () => {
                 <div className="mt-1 w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
                   <MapPin size={16} />
                 </div>
+
                 <p className="text-gray-700 text-sm leading-relaxed">
                   KPHB, Hitech City Road,
                   <br />
@@ -143,6 +151,7 @@ const Footer = () => {
                 <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
                   <Phone size={16} />
                 </div>
+
                 <a
                   href="tel:+918309390566"
                   className="text-gray-700 text-sm hover:text-orange-600 transition-colors"
@@ -155,9 +164,10 @@ const Footer = () => {
                 <div className="w-8 h-8 rounded-md bg-gray-300 flex items-center justify-center text-orange-500 group-hover:bg-orange-100 transition-colors shrink-0">
                   <Mail size={16} />
                 </div>
+
                 <a
                   href="mailto:info@vblptechsolutions.com"
-                  className="text-gray-700 text-sm hover:text-orange-600 transition-colors"
+                  className="text-gray-700 text-sm hover:text-orange-600 transition-colors break-all"
                 >
                   info@vblptechsolutions.com
                 </a>
@@ -169,14 +179,15 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-400 pt-3 -mt-5 flex flex-col md:flex-row justify-between items-center gap-4">
+
+        <div className="border-t border-gray-400 pt-4 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
 
           <p className="text-gray-700 text-sm">
             © {new Date().getFullYear()} VBLP Digital. All Rights Reserved.
           </p>
 
           <div className="flex gap-6 text-sm">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-500 font-semibold">
+            <span className="text-gray-700 text-sm ">
               Powered by VBLP Tech Solutions
             </span>
           </div>

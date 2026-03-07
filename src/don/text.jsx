@@ -80,7 +80,7 @@ const Testimonial = () => {
         <h1 className="text-3xl md:text-6xl font-bold bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
           Client Success Stories
         </h1>
-        <p className="text-slate-600 mt-2 font-medium">
+        <p className="text-slate-600 mt-2 font-medium text-[20px]">
           Trusted by industry leaders worldwide
         </p>
       </div>

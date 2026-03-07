@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-16 md:py-20 overflow-hidden">
+    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-10 overflow-hidden">
 
       <motion.div
         ref={ref}
@@ -63,8 +63,9 @@ export default function WhyChooseUs() {
           </h2>
 
           {/* Description */}
-          <p className="text-gray-600 mt-6 leading-relaxed text-sm sm:text-base">
-            At VBLP Digital Marketing, we focus on helping businesses grow in the
+          <p className="text-gray-600 mt-6 leading-relaxed text-[20px]">
+            <span className="font-semibold text-orange-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
+             Digital Marketing, we focus on helping businesses grow in the
             digital world through smart strategies, creative campaigns, and
             data-driven marketing.
 
@@ -117,20 +118,6 @@ export default function WhyChooseUs() {
               whileHover={{ y: -6 }}
               className="flex gap-4"
             >
-              <div className="bg-orange-500 text-white p-3 md:p-4 rounded-lg flex items-center justify-center shadow-md">
-                <Clock size={26} />
-              </div>
-
-              <div>
-                <h4 className="font-semibold text-base md:text-lg">
-                  Always On Time
-                </h4>
-
-                <p className="text-gray-600 text-sm mt-1 md:mt-2">
-                  We ensure every marketing campaign launches on time
-                  to maximize business growth.
-                </p>
-              </div>
             </motion.div>
 
             {/* Feature 2 */}
@@ -139,20 +126,7 @@ export default function WhyChooseUs() {
               whileHover={{ y: -6 }}
               className="flex gap-4"
             >
-              <div className="bg-orange-500 text-white p-3 md:p-4 rounded-lg flex items-center justify-center shadow-md">
-                <Headphones size={26} />
-              </div>
-
-              <div>
-                <h4 className="font-semibold text-base md:text-lg">
-                  24/7 Customer Support
-                </h4>
-
-                <p className="text-gray-600 text-sm mt-1 md:mt-2">
-                  Our team is always available to support your business
-                  and provide continuous marketing improvements.
-                </p>
-              </div>
+              
             </motion.div>
 
           </div>
@@ -173,7 +147,7 @@ export default function WhyChooseUs() {
             bg-gray-900 text-orange-500 p-4 md:p-6 rounded-2xl shadow-xl z-10 text-center"
           >
             <h3 className="text-2xl md:text-3xl font-bold">
-              {inView && <CountUp end={16} duration={3} />}+
+              {inView && <CountUp end={9} duration={3} />}+
             </h3>
 
             <p className="text-xs md:text-sm mt-1">

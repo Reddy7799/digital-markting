@@ -3,7 +3,7 @@ import { PhoneCall } from "lucide-react";
 
 export default function AboutSection() {
   return (
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 overflow-hidden -mt-5  px-6" id="about">
+    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 overflow-hidden   px-6" id="about">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16 items-center mb-10">
 
         {/* LEFT IMAGES */}
@@ -43,8 +43,9 @@ export default function AboutSection() {
             Smart and effective <br /> business .
           </h1>
 
-          <p className="mt-6 md:mt-7 text-gray-600 leading-relaxed text-sm md:text-base">
-            VBLP Tech Solutions is a results-driven digital marketing and technology company dedicated to helping businesses grow in the digital world. We specialize in services such as Search Engine Optimization (SEO), Social Media Marketing, Website Development, Google Ads, and Online Branding. Our team combines creativity, data-driven strategies, and modern technology to deliver powerful marketing solutions that improve brand visibility, attract the right audience, and generate measurable results. At VBLP, our mission is to help businesses build a strong online presence and achieve long-term digital success.
+          <p className="mt-6 md:mt-7 text-gray-600 leading-relaxed text-[20px]">
+          <span className="font-semibold text-orange-600 text-2xl"> VBLP Tech Solutions Pvt. Ltd.</span>
+           is a results-driven digital marketing and technology company dedicated to helping businesses grow in the digital world. We specialize in services such as Search Engine Optimization (SEO), Social Media Marketing, Website Development, Google Ads, and Online Branding.
           </p>
 
           <div className="flex items-center gap-6 mt-8">

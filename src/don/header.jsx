@@ -56,7 +56,7 @@ function Navbar() {
 
     <nav className="fixed top-0 w-full z-50 shadow-lg">
 
-      <div className="bg-gradient-to-r from-gray-200 via-orange-300 to-red-300 backdrop-blur-xl">
+      <div className="bg-gradient-to-r from-gray-400 via-orange-400 to-red-400 backdrop-blur-xl">
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
 

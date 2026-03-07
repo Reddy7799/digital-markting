@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Star } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 
 export default function HeroSection() {
 
@@ -85,7 +85,7 @@ export default function HeroSection() {
 
   return (
 
-    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100  text-white py-10 px-6" id="contact">
+    <section className="bg-gradient-to-r from-gray-100 via-orange-100 to-red-100 py-10 px-6" id="contact">
 
       <motion.div
         variants={container}
@@ -98,42 +98,41 @@ export default function HeroSection() {
 
         <motion.div variants={item}>
 
-           <div className="flex items-center gap-3 mb-4">
+          <div className="flex items-center gap-3 mb-4">
             <span className="w-8 h-[2px] bg-orange-500"></span>
             <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
               Get in touch
             </h2>
           </div>
 
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent ">
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent">
             Best digital marketing Agency in
-            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent "> Hyderabad</span>
+            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent"> Hyderabad</span>
           </h1>
 
-          <p className="mt-6 text-gray-500 leading-relaxed">
-            we provide  digital marketing services 
-            <span className="bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent font-semibold"> VBLP Tech Solutions Pvt. Ltd.</span>
+          <p className="mt-6 text-gray-600 leading-relaxed text-[20px]">
+            We provide digital marketing services at
+            <span className="font-semibold text-orange-600"> VBLP Tech Solutions Pvt. Ltd.</span>
             in Hyderabad that help businesses grow online, generate quality leads, and increase brand visibility. Our expert team uses proven strategies, advanced tools, and creative campaigns to deliver measurable results for your business.
 
-Whether you are a startup, small business, or established brand, our customized digital marketing solutions help you reach the right audience and achieve your marketing goals.
+            Whether you are a startup, small business.
           </p>
-
 
           {/* CONTACT BOXES */}
 
-          <div className="mt-10 space-y-6">
+          <div className="mt-8 space-y-4">
 
             {/* CALL */}
 
-            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+            <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-4 rounded-xl">
-                <Phone size={22}/>
+              <div className="bg-orange-500 p-3 rounded-lg text-white">
+                <Phone size={20}/>
               </div>
 
               <div>
-                <p className="text-gray-500 text-sm">Call Us</p>
-                <p className="font-semibold text-lg text-black">8309390566</p>
+                <p className="text-gray-500 text-xs">Call Us</p>
+                <p className="font-semibold text-base text-black">8309390566</p>
               </div>
 
             </div>
@@ -141,15 +140,15 @@ Whether you are a startup, small business, or established brand, our customized 
 
             {/* EMAIL */}
 
-            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+            <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-4 rounded-xl">
-                <Mail size={22}/>
+              <div className="bg-orange-500 p-3 rounded-lg text-white">
+                <Mail size={20}/>
               </div>
 
               <div>
-                <p className="text-gray-500 text-sm">Email Us</p>
-                <p className="font-semibold text-lg  text-black ">
+                <p className="text-gray-500 text-xs">Email Us</p>
+                <p className="font-semibold text-base text-black">
                   info@vblptechsolutions.com
                 </p>
               </div>
@@ -159,15 +158,15 @@ Whether you are a startup, small business, or established brand, our customized 
 
             {/* ADDRESS */}
 
-            <div className="flex items-center gap-5 bg-white/10 p-5  border-2 rounded-2xl">
+            <div className="flex items-center gap-4 bg-white p-4 border rounded-xl shadow-sm">
 
-              <div className="bg-orange-500 p-4 rounded-xl">
-                <MapPin size={22}/>
+              <div className="bg-orange-500 p-3 rounded-lg text-white">
+                <MapPin size={20}/>
               </div>
 
               <div>
-                <p className="text-gray-500 text-sm">Visit Us</p>
-                <p className="font-semibold text-lg  text-black ">
+                <p className="text-gray-500 text-xs">Visit Us</p>
+                <p className="font-semibold text-base text-black">
                   KPHB, Hitech City Road, Hyderabad
                 </p>
               </div>
@@ -185,7 +184,7 @@ Whether you are a startup, small business, or established brand, our customized 
           variants={item}
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 6, repeat: Infinity }}
-          className="bg-white/90 text-black backdrop-blur-md p-10 rounded-3xl shadow-xl"
+          className="bg-white/90 text-black backdrop-blur-md p-10 rounded-3xl shadow-xl mt-25"
         >
 
           <p className="text-sm tracking-widest text-gray-500">
@@ -196,7 +195,7 @@ Whether you are a startup, small business, or established brand, our customized 
             Request a free quote
           </h2>
 
-          <form onSubmit={handleSubmit} className="mt-8 space-y-5">
+          <form onSubmit={handleSubmit} className="mt-10 space-y-5">
 
             <div className="grid grid-cols-2 gap-4">
 
@@ -248,10 +247,12 @@ Whether you are a startup, small business, or established brand, our customized 
               </p>
             )}
 
+            {/* BUTTON */}
+
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full px-8 py-4 bg-orange-500 text-white rounded-xl font-semibold hover:bg-orange-600 transition"
+              className="w-full px-8 py-4 bg-orange-500 text-white rounded-xl font-semibold border-2 border-orange-500 hover:bg-white hover:text-orange-500 transition"
             >
               {isSubmitting ? "Sending..." : "Submit Message"}
             </button>

@@ -92,7 +92,7 @@ export default function Bento() {
             Projects
           </h2>
 
-          <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="mt-4 text-[20px] text-gray-600 max-w-2xl mx-auto">
             Real digital marketing campaigns delivering measurable growth,
             brand visibility, and high-quality leads.
           </p>

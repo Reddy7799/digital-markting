@@ -66,7 +66,7 @@ export default function Otherservice() {
             Explore Our Other Services
           </h2>
 
-          <p className="text-gray-500 max-w-xl mx-auto">
+          <p className="text-gray-500 max-w-xl mx-auto text-[20px]">
             Professional digital solutions tailored to your business needs.
           </p>
         </div>

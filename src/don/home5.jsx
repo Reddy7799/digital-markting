@@ -1,18 +1,16 @@
 import React, { useState, useEffect } from "react";
 import { ArrowRight } from "lucide-react";
-import { motion } from "framer-motion"; // ✅ missing import
+import { motion } from "framer-motion";
 
 const Hero = () => {
   const [isScrolled, setIsScrolled] = useState(false);
 
-  // Detect scroll
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Scroll to Contact
   const goToContact = () => {
     const section = document.getElementById("contact");
     if (section) {
@@ -26,7 +24,7 @@ const Hero = () => {
       id="home"
     >
       {/* Background Gradient */}
-      <div className="absolute top-0 left-0 w-full lg:w-[60%] h-full bg-gradient-to-br from-red-200 via-orange-200 to-red-100 z-0"></div>
+      <div className="absolute top-0 left-0 w-full lg:w-[90%] h-full bg-gradient-to-br from-red-200 via-orange-200 to-red-100 z-0"></div>
 
       {/* Curve SVG */}
       <svg
@@ -48,60 +46,65 @@ const Hero = () => {
       </svg>
 
       {/* Hero Content */}
-      <div className="relative z-10 flex flex-col lg:flex-row items-center min-h-screen pt-20">
-        
+      <div className="relative z-10 flex flex-col lg:flex-row items-center min-h-screen pt-16 sm:pt-20">
+
         {/* LEFT TEXT */}
-        <div className="w-full lg:w-1/2 flex items-center justify-center px-6 lg:px-16 py-12">
-          <div className="max-w-lg">
-            <div className="flex items-center gap-3 mb-4">
+
+        <div className="w-full lg:w-1/2 flex items-center justify-center px-4 sm:px-6 lg:px-16 py-10">
+
+          <div className="max-w-md text-center lg:text-left">
+
+            <div className="flex items-center justify-center lg:justify-start gap-3 mb-4">
               <span className="w-8 h-[2px] bg-orange-500"></span>
-              <h2 className="text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
+
+              <h2 className="text-xs sm:text-sm md:text-lg font-semibold text-orange-500 tracking-wide">
                 A Creative
               </h2>
             </div>
 
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent leading-[1.05] tracking-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl mb-6 sm:mb-10 font-bold bg-gradient-to-r from-black via-orange-500 to-red-500 bg-clip-text text-transparent leading-tight">
               Digital Marketing
             </h1>
 
-            <p className="text-gray-800 mt-6 leading-relaxed text-sm sm:text-base">
-              At VBLP Tech Solutions Pvt. Ltd., we help businesses grow faster
-              with powerful digital marketing strategies designed to increase
-              visibility, generate quality leads, and build strong online
-              brands. Our team combines creativity, data-driven insights, and
-              the latest marketing tools to deliver measurable results.
-              In today’s digital world, having a strong online presence is
-              essential. Our digital marketing services ensure your business
-              reaches the right audience at the right time through targeted
-              campaigns and optimized strategies.
+            <p className="text-gray-800 leading-relaxed mb-5 text-[20px] ">
+              <span className="font-semibold text-orange-600"> VBLP Tech Solutions Pvt. Ltd.</span>
+               we help businesses grow faster
+              with powerful digital marketing 
             </p>
 
             {/* Button */}
-            <button
-              onClick={goToContact}
-              className="mt-10 group flex items-center gap-3 bg-orange-600 text-black font-semibold px-8 py-4 rounded-full shadow-lg border-2 border-orange-600 transition-all duration-300 hover:bg-white hover:text-orange-600 hover:scale-105"
-            >
-              Get Started
-              <ArrowRight
-                size={20}
-                className="group-hover:translate-x-1 transition-transform"
-              />
-            </button>
+
+            <div className="flex justify-center lg:justify-start">
+              <button
+                onClick={goToContact}
+                className="mt-8 sm:mt-10 group flex items-center gap-3 bg-orange-600 text-white font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg border-2 border-orange-600 transition-all duration-300 hover:bg-white hover:text-orange-600 hover:scale-105"
+              >
+                Get Started
+
+                <ArrowRight
+                  size={18}
+                  className="group-hover:translate-x-1 transition-transform"
+                />
+              </button>
+            </div>
+
           </div>
         </div>
 
         {/* RIGHT IMAGE */}
-        <div className="w-full lg:w-1/2 relative h-[500px] lg:h-full flex items-center justify-center p-6 lg:p-0">
+
+        <div className="w-full lg:w-1/2 relative h-[320px] sm:h-[420px] lg:h-full flex items-center justify-center p-4 sm:p-6 lg:p-0">
+
           <div className="absolute inset-0 bg-gradient-to-r from-orange-300 to-red-300 rounded-[60%_40%_30%_70%/60%_30%_70%_40%] blur-3xl opacity-40"></div>
 
-          {/* Blob Shape Image */}
           <motion.img
             src="/got/image22.png"
             alt="Digital marketing illustration"
-            className="relative rounded-[60%_40%_30%_70%/60%_30%_70%_40%] object-cover shadow-2xl"
+            className="relative w-[260px] sm:w-[340px] lg:w-auto rounded-[60%_40%_30%_70%/60%_30%_70%_40%] object-cover shadow-2xl"
             animate={{ y: [0, -12, 0] }}
             transition={{ duration: 6, repeat: Infinity }}
           />
+
         </div>
 
       </div>
