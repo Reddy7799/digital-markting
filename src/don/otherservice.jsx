@@ -27,13 +27,13 @@ export default function Otherservice() {
     {
       icon: <Search size={28} />,
       title: "SEO Optimization",
-      desc: "Improve your website ranking and drive organic traffic.",
+      desc: "Improve your website ranking and drive organic traffic of the all website.",
       link: "https://seo.vblptechsolutions.com/"
     },
     {
       icon: <Globe size={28} />,
       title: "Website design",
-      desc: "Strategic promotion of brands and their services online.",
+      desc: "Your website is the digital face of your business. A well-designed website.",
       link: "https://web-design.vblptechsolutions.com/"
     },
     {
